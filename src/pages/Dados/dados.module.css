@@ -8,9 +8,10 @@
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 
 }
-li{
+ul{
     background-color: rgb(255, 255, 255);
-    padding: 6px;
+    padding: 6px 6px;
     border-radius: 8px;
+    text-align-last: center;
 }
 

@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
-*{
-    background-color: rgb(245, 255, 109);
+html, body{
+    height: 100%;
+    margin: 0;
+    background: linear-gradient(315deg, #FFE5A8 , #FDBB2D);
+    background-repeat: no-repeat;
 }
